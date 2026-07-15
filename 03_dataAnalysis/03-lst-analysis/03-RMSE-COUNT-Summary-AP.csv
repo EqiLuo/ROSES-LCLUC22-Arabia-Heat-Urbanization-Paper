@@ -1,0 +1,10 @@
+Metric,2000,2020
+Observation Count - Mean ± SD,48.2 ± 19.8,66.2 ± 21.9
+Observation Count - Median,46.0,57.0
+Observation Count - % pixels ≥40,71.4%,99.6%
+Observation Count - % pixels ≥20,95.1%,100.0%
+Observation Count - % pixels ≥10,99.5%,100.0%
+RMSE (°C) - Mean ± SD,288.03 ± 71.52,314.19 ± 60.07
+RMSE (°C) - Median,283.00,309.00
+RMSE (°C) - 25th-75th percentile,241.00-330.00,273.00-349.00
+RMSE (°C) - % pixels <2.5°C,29.6%,12.3%

@@ -1,0 +1,351 @@
+class_2000,class_2020,area_change,Country
+Built Up,Built Up,22848.76,Iran
+Cropland,Built Up,8660.81,Iran
+Vegetation,Built Up,10520.78,Iran
+Barren,Built Up,14587.63,Iran
+Water,Built Up,76.28,Iran
+Built Up,Cropland,0.0,Iran
+Cropland,Cropland,143899.03,Iran
+Vegetation,Cropland,17932.74,Iran
+Barren,Cropland,27011.11,Iran
+Water,Cropland,160.48,Iran
+Built Up,Vegetation,0.0,Iran
+Cropland,Vegetation,6690.87,Iran
+Vegetation,Vegetation,345999.63,Iran
+Barren,Vegetation,8404.04,Iran
+Water,Vegetation,406.85,Iran
+Built Up,Barren,0.0,Iran
+Cropland,Barren,10482.18,Iran
+Vegetation,Barren,4961.14,Iran
+Barren,Barren,1628109.42,Iran
+Water,Barren,4139.64,Iran
+Built Up,Water,0.0,Iran
+Cropland,Water,253.25,Iran
+Vegetation,Water,1063.48,Iran
+Barren,Water,6679.9,Iran
+Water,Water,34270.21,Iran
+Built Up,Built Up,2275.57,Yemen
+Cropland,Built Up,208.54,Yemen
+Vegetation,Built Up,1306.19,Yemen
+Barren,Built Up,1563.8,Yemen
+Water,Built Up,0.7,Yemen
+Built Up,Cropland,0.0,Yemen
+Cropland,Cropland,5136.3,Yemen
+Vegetation,Cropland,899.47,Yemen
+Barren,Cropland,1279.32,Yemen
+Water,Cropland,0.5,Yemen
+Built Up,Vegetation,0.0,Yemen
+Cropland,Vegetation,376.94,Yemen
+Vegetation,Vegetation,43701.24,Yemen
+Barren,Vegetation,1814.47,Yemen
+Water,Vegetation,3.93,Yemen
+Built Up,Barren,0.0,Yemen
+Cropland,Barren,645.73,Yemen
+Vegetation,Barren,1833.02,Yemen
+Barren,Barren,488204.46,Yemen
+Water,Barren,22.36,Yemen
+Built Up,Water,0.0,Yemen
+Cropland,Water,0.55,Yemen
+Vegetation,Water,7.41,Yemen
+Barren,Water,105.68,Yemen
+Water,Water,20285.71,Yemen
+Built Up,Built Up,8635.56,Saudi_Arabia
+Cropland,Built Up,260.32,Saudi_Arabia
+Vegetation,Built Up,890.17,Saudi_Arabia
+Barren,Built Up,10377.54,Saudi_Arabia
+Water,Built Up,25.36,Saudi_Arabia
+Built Up,Cropland,0.0,Saudi_Arabia
+Cropland,Cropland,9626.03,Saudi_Arabia
+Vegetation,Cropland,259.84,Saudi_Arabia
+Barren,Cropland,6595.39,Saudi_Arabia
+Water,Cropland,0.83,Saudi_Arabia
+Built Up,Vegetation,0.0,Saudi_Arabia
+Cropland,Vegetation,280.94,Saudi_Arabia
+Vegetation,Vegetation,13533.41,Saudi_Arabia
+Barren,Vegetation,2702.29,Saudi_Arabia
+Water,Vegetation,12.21,Saudi_Arabia
+Built Up,Barren,0.0,Saudi_Arabia
+Cropland,Barren,7217.02,Saudi_Arabia
+Vegetation,Barren,2197.22,Saudi_Arabia
+Barren,Barren,2403362.06,Saudi_Arabia
+Water,Barren,219.32,Saudi_Arabia
+Built Up,Water,0.0,Saudi_Arabia
+Cropland,Water,0.75,Saudi_Arabia
+Vegetation,Water,13.66,Saudi_Arabia
+Barren,Water,681.56,Saudi_Arabia
+Water,Water,38159.66,Saudi_Arabia
+Built Up,Built Up,1856.57,United_Arab_Emirates
+Cropland,Built Up,82.18,United_Arab_Emirates
+Vegetation,Built Up,123.91,United_Arab_Emirates
+Barren,Built Up,2541.11,United_Arab_Emirates
+Water,Built Up,52.37,United_Arab_Emirates
+Built Up,Cropland,0.0,United_Arab_Emirates
+Cropland,Cropland,29.22,United_Arab_Emirates
+Vegetation,Cropland,6.91,United_Arab_Emirates
+Barren,Cropland,69.53,United_Arab_Emirates
+Water,Cropland,0.07,United_Arab_Emirates
+Built Up,Vegetation,0.0,United_Arab_Emirates
+Cropland,Vegetation,53.86,United_Arab_Emirates
+Vegetation,Vegetation,142.72,United_Arab_Emirates
+Barren,Vegetation,198.28,United_Arab_Emirates
+Water,Vegetation,15.89,United_Arab_Emirates
+Built Up,Barren,0.0,United_Arab_Emirates
+Cropland,Barren,246.47,United_Arab_Emirates
+Vegetation,Barren,211.45,United_Arab_Emirates
+Barren,Barren,85071.66,United_Arab_Emirates
+Water,Barren,180.2,United_Arab_Emirates
+Built Up,Water,0.0,United_Arab_Emirates
+Cropland,Water,0.01,United_Arab_Emirates
+Vegetation,Water,9.3,United_Arab_Emirates
+Barren,Water,223.93,United_Arab_Emirates
+Water,Water,12187.05,United_Arab_Emirates
+Built Up,Built Up,224.76,Bahrain
+Cropland,Built Up,1.86,Bahrain
+Vegetation,Built Up,14.96,Bahrain
+Barren,Built Up,142.79,Bahrain
+Water,Built Up,39.42,Bahrain
+Built Up,Cropland,0.0,Bahrain
+Cropland,Cropland,0.5,Bahrain
+Vegetation,Cropland,0.39,Bahrain
+Barren,Cropland,0.74,Bahrain
+Water,Cropland,0.0,Bahrain
+Built Up,Vegetation,0.0,Bahrain
+Cropland,Vegetation,0.22,Bahrain
+Vegetation,Vegetation,4.21,Bahrain
+Barren,Vegetation,1.8,Bahrain
+Water,Vegetation,0.06,Bahrain
+Built Up,Barren,0.0,Bahrain
+Cropland,Barren,0.37,Bahrain
+Vegetation,Barren,1.16,Bahrain
+Barren,Barren,466.82,Bahrain
+Water,Barren,47.73,Bahrain
+Built Up,Water,0.0,Bahrain
+Cropland,Water,0.0,Bahrain
+Vegetation,Water,0.03,Bahrain
+Barren,Water,4.13,Bahrain
+Water,Water,1251.48,Bahrain
+Built Up,Built Up,4411.49,Syria
+Cropland,Built Up,1557.47,Syria
+Vegetation,Built Up,1982.3,Syria
+Barren,Built Up,799.33,Syria
+Water,Built Up,4.77,Syria
+Built Up,Cropland,0.0,Syria
+Cropland,Cropland,57605.45,Syria
+Vegetation,Cropland,2551.79,Syria
+Barren,Cropland,6696.64,Syria
+Water,Cropland,61.44,Syria
+Built Up,Vegetation,0.0,Syria
+Cropland,Vegetation,3408.36,Syria
+Vegetation,Vegetation,24946.66,Syria
+Barren,Vegetation,2026.2,Syria
+Water,Vegetation,39.26,Syria
+Built Up,Barren,0.0,Syria
+Cropland,Barren,3471.29,Syria
+Vegetation,Barren,882.97,Syria
+Barren,Barren,159135.79,Syria
+Water,Barren,51.4,Syria
+Built Up,Water,0.0,Syria
+Cropland,Water,31.67,Syria
+Vegetation,Water,56.98,Syria
+Barren,Water,140.72,Syria
+Water,Water,3132.48,Syria
+Built Up,Built Up,586.49,Kuwait
+Cropland,Built Up,18.98,Kuwait
+Vegetation,Built Up,15.16,Kuwait
+Barren,Built Up,738.95,Kuwait
+Water,Built Up,2.83,Kuwait
+Built Up,Cropland,0.0,Kuwait
+Cropland,Cropland,23.86,Kuwait
+Vegetation,Cropland,1.94,Kuwait
+Barren,Cropland,51.67,Kuwait
+Water,Cropland,0.0,Kuwait
+Built Up,Vegetation,0.0,Kuwait
+Cropland,Vegetation,2.04,Kuwait
+Vegetation,Vegetation,4.25,Kuwait
+Barren,Vegetation,34.38,Kuwait
+Water,Vegetation,0.12,Kuwait
+Built Up,Barren,0.0,Kuwait
+Cropland,Barren,7.58,Kuwait
+Vegetation,Barren,7.28,Kuwait
+Barren,Barren,21661.8,Kuwait
+Water,Barren,21.23,Kuwait
+Built Up,Water,0.0,Kuwait
+Cropland,Water,0.03,Kuwait
+Vegetation,Water,0.05,Kuwait
+Barren,Water,81.22,Kuwait
+Water,Water,2823.13,Kuwait
+Built Up,Built Up,3261.87,Israel
+Cropland,Built Up,439.91,Israel
+Vegetation,Built Up,445.29,Israel
+Barren,Built Up,162.31,Israel
+Water,Built Up,3.88,Israel
+Built Up,Cropland,0.0,Israel
+Cropland,Cropland,4317.09,Israel
+Vegetation,Cropland,537.55,Israel
+Barren,Cropland,75.12,Israel
+Water,Cropland,7.21,Israel
+Built Up,Vegetation,0.0,Israel
+Cropland,Vegetation,493.6,Israel
+Vegetation,Vegetation,4551.17,Israel
+Barren,Vegetation,112.02,Israel
+Water,Vegetation,5.42,Israel
+Built Up,Barren,0.0,Israel
+Cropland,Barren,80.95,Israel
+Vegetation,Barren,102.8,Israel
+Barren,Barren,16467.37,Israel
+Water,Barren,31.18,Israel
+Built Up,Water,0.0,Israel
+Cropland,Water,11.89,Israel
+Vegetation,Water,7.4,Israel
+Barren,Water,10.87,Israel
+Water,Water,2051.18,Israel
+Built Up,Built Up,376.79,Qatar
+Cropland,Built Up,6.28,Qatar
+Vegetation,Built Up,9.47,Qatar
+Barren,Built Up,906.0,Qatar
+Water,Built Up,24.49,Qatar
+Built Up,Cropland,0.0,Qatar
+Cropland,Cropland,18.53,Qatar
+Vegetation,Cropland,1.89,Qatar
+Barren,Cropland,43.38,Qatar
+Water,Cropland,0.01,Qatar
+Built Up,Vegetation,0.0,Qatar
+Cropland,Vegetation,2.31,Qatar
+Vegetation,Vegetation,9.82,Qatar
+Barren,Vegetation,28.8,Qatar
+Water,Vegetation,4.81,Qatar
+Built Up,Barren,0.0,Qatar
+Cropland,Barren,5.95,Qatar
+Vegetation,Barren,5.74,Qatar
+Barren,Barren,13531.7,Qatar
+Water,Barren,33.31,Qatar
+Built Up,Water,0.0,Qatar
+Cropland,Water,0.02,Qatar
+Vegetation,Water,0.88,Qatar
+Barren,Water,46.98,Qatar
+Water,Water,3814.2,Qatar
+Built Up,Built Up,1403.95,Jordan
+Cropland,Built Up,310.34,Jordan
+Vegetation,Built Up,813.77,Jordan
+Barren,Built Up,566.46,Jordan
+Water,Built Up,0.94,Jordan
+Built Up,Cropland,0.0,Jordan
+Cropland,Cropland,2353.44,Jordan
+Vegetation,Cropland,199.07,Jordan
+Barren,Cropland,666.74,Jordan
+Water,Cropland,0.21,Jordan
+Built Up,Vegetation,0.0,Jordan
+Cropland,Vegetation,176.51,Jordan
+Vegetation,Vegetation,3296.56,Jordan
+Barren,Vegetation,260.83,Jordan
+Water,Vegetation,0.23,Jordan
+Built Up,Barren,0.0,Jordan
+Cropland,Barren,331.45,Jordan
+Vegetation,Barren,276.65,Jordan
+Barren,Barren,110306.92,Jordan
+Water,Barren,54.88,Jordan
+Built Up,Water,0.0,Jordan
+Cropland,Water,3.02,Jordan
+Vegetation,Water,2.42,Jordan
+Barren,Water,42.91,Jordan
+Water,Water,732.26,Jordan
+Built Up,Built Up,1319.59,Oman
+Cropland,Built Up,31.68,Oman
+Vegetation,Built Up,389.8,Oman
+Barren,Built Up,1537.47,Oman
+Water,Built Up,3.59,Oman
+Built Up,Cropland,0.0,Oman
+Cropland,Cropland,76.38,Oman
+Vegetation,Cropland,26.28,Oman
+Barren,Cropland,172.85,Oman
+Water,Cropland,0.0,Oman
+Built Up,Vegetation,0.0,Oman
+Cropland,Vegetation,10.61,Oman
+Vegetation,Vegetation,3591.85,Oman
+Barren,Vegetation,239.06,Oman
+Water,Vegetation,1.19,Oman
+Built Up,Barren,0.0,Oman
+Cropland,Barren,23.17,Oman
+Vegetation,Barren,203.72,Oman
+Barren,Barren,378264.26,Oman
+Water,Barren,25.1,Oman
+Built Up,Water,0.0,Oman
+Cropland,Water,0.0,Oman
+Vegetation,Water,1.1,Oman
+Barren,Water,119.06,Oman
+Water,Water,15996.96,Oman
+Built Up,Built Up,2125.28,Lebanon
+Cropland,Built Up,205.91,Lebanon
+Vegetation,Built Up,1239.52,Lebanon
+Barren,Built Up,26.03,Lebanon
+Water,Built Up,2.18,Lebanon
+Built Up,Cropland,0.0,Lebanon
+Cropland,Cropland,935.83,Lebanon
+Vegetation,Cropland,209.15,Lebanon
+Barren,Cropland,13.25,Lebanon
+Water,Cropland,0.14,Lebanon
+Built Up,Vegetation,0.0,Lebanon
+Cropland,Vegetation,182.34,Lebanon
+Vegetation,Vegetation,8639.52,Lebanon
+Barren,Vegetation,16.22,Lebanon
+Water,Vegetation,0.61,Lebanon
+Built Up,Barren,0.0,Lebanon
+Cropland,Barren,5.15,Lebanon
+Vegetation,Barren,42.23,Lebanon
+Barren,Barren,702.68,Lebanon
+Water,Barren,2.18,Lebanon
+Built Up,Water,0.0,Lebanon
+Cropland,Water,1.32,Lebanon
+Vegetation,Water,4.04,Lebanon
+Barren,Water,0.57,Lebanon
+Water,Water,1603.69,Lebanon
+Built Up,Built Up,1386.73,Palestine
+Cropland,Built Up,172.44,Palestine
+Vegetation,Built Up,709.99,Palestine
+Barren,Built Up,66.54,Palestine
+Water,Built Up,0.67,Palestine
+Built Up,Cropland,0.0,Palestine
+Cropland,Cropland,562.37,Palestine
+Vegetation,Cropland,134.49,Palestine
+Barren,Cropland,11.58,Palestine
+Water,Cropland,0.24,Palestine
+Built Up,Vegetation,0.0,Palestine
+Cropland,Vegetation,80.94,Palestine
+Vegetation,Vegetation,3472.05,Palestine
+Barren,Vegetation,90.91,Palestine
+Water,Vegetation,0.65,Palestine
+Built Up,Barren,0.0,Palestine
+Cropland,Barren,13.15,Palestine
+Vegetation,Barren,47.05,Palestine
+Barren,Barren,1522.9,Palestine
+Water,Barren,12.51,Palestine
+Built Up,Water,0.0,Palestine
+Cropland,Water,0.33,Palestine
+Vegetation,Water,0.45,Palestine
+Barren,Water,1.1,Palestine
+Water,Water,516.01,Palestine
+Built Up,Built Up,3637.08,Iraq
+Cropland,Built Up,3106.71,Iraq
+Vegetation,Built Up,5233.21,Iraq
+Barren,Built Up,4219.29,Iraq
+Water,Built Up,29.83,Iraq
+Built Up,Cropland,0.0,Iraq
+Cropland,Cropland,54141.57,Iraq
+Vegetation,Cropland,8154.99,Iraq
+Barren,Cropland,23651.03,Iraq
+Water,Cropland,145.08,Iraq
+Built Up,Vegetation,0.0,Iraq
+Cropland,Vegetation,2652.28,Iraq
+Vegetation,Vegetation,44913.81,Iraq
+Barren,Vegetation,6066.67,Iraq
+Water,Vegetation,174.64,Iraq
+Built Up,Barren,0.0,Iraq
+Cropland,Barren,6100.75,Iraq
+Vegetation,Barren,4417.27,Iraq
+Barren,Barren,426340.43,Iraq
+Water,Barren,1099.23,Iraq
+Built Up,Water,0.0,Iraq
+Cropland,Water,368.84,Iraq
+Vegetation,Water,1330.58,Iraq
+Barren,Water,6649.15,Iraq
+Water,Water,7234.6,Iraq

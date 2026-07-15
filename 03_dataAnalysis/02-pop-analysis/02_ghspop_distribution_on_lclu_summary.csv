@@ -1,0 +1,22 @@
+class_2000,class_2020,lclu_change,pop_2000,pop_2020,pop_change
+Built Up,Built Up,11,23536924,39698330,16161406
+Cropland,Built Up,21,194707,391852,197145
+Cropland,Cropland,22,360572,650449,289877
+Cropland,Vegetation,23,58872,112974,54102
+Cropland,Barren,24,52222,124624,72402
+Cropland,Water,25,10,22,12
+Vegetation,Built Up,31,2037143,3606377,1569234
+Vegetation,Cropland,32,115331,181096,65765
+Vegetation,Vegetation,33,3425340,5759217,2333877
+Vegetation,Barren,34,301241,527366,226125
+Vegetation,Water,35,490,1220,730
+Barren,Built Up,41,9720000,22828594,13108594
+Barren,Cropland,42,42368,69482,27114
+Barren,Vegetation,43,225338,387135,161797
+Barren,Barren,44,8929660,16208797,7279137
+Barren,Water,45,10880,26459,15579
+Water,Built Up,51,3509,52266,48757
+Water,Cropland,52,7,10,3
+Water,Vegetation,53,26,97,71
+Water,Barren,54,2506,16711,14205
+Water,Water,55,20498,65041,44543

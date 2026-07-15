@@ -1,0 +1,41 @@
+class_2000,class_2020,Country,proportion_pop_increase
+Built Up,Built Up,Arabian_Peninsula,51.99120164954917
+Cropland,Built Up,Arabian_Peninsula,0.6341925534102728
+Vegetation,Built Up,Arabian_Peninsula,5.048078662986833
+Barren,Built Up,Arabian_Peninsula,42.16968395275442
+Water,Built Up,Arabian_Peninsula,0.15684318129931046
+Built Up,Built Up,United_Arab_Emirates,47.51508365530637
+Cropland,Built Up,United_Arab_Emirates,0.11859629266000879
+Vegetation,Built Up,United_Arab_Emirates,0.3998804832145376
+Barren,Built Up,United_Arab_Emirates,51.69986485324676
+Water,Built Up,United_Arab_Emirates,0.26657471557232654
+Built Up,Built Up,Qatar,49.272171707523285
+Cropland,Built Up,Qatar,0.031653544587294684
+Vegetation,Built Up,Qatar,0.12585205448271097
+Barren,Built Up,Qatar,50.442743158160006
+Water,Built Up,Qatar,0.12757953524670457
+Built Up,Built Up,Saudi_Arabia,54.18474573475523
+Cropland,Built Up,Saudi_Arabia,0.19828803829480654
+Vegetation,Built Up,Saudi_Arabia,0.5889608530876229
+Barren,Built Up,Saudi_Arabia,44.96816776564935
+Water,Built Up,Saudi_Arabia,0.059837608212984
+Built Up,Built Up,Bahrain,77.77379282023202
+Cropland,Built Up,Bahrain,0.08966154477943945
+Vegetation,Built Up,Bahrain,1.309195441634441
+Barren,Built Up,Bahrain,17.77981588583553
+Water,Built Up,Bahrain,3.0475343075185655
+Built Up,Built Up,Yemen,43.89515509495973
+Cropland,Built Up,Yemen,2.51461726115071
+Vegetation,Built Up,Yemen,22.25288020777688
+Barren,Built Up,Yemen,31.332609624689024
+Water,Built Up,Yemen,0.0047378114236582775
+Built Up,Built Up,Kuwait,68.22828466666266
+Cropland,Built Up,Kuwait,0.05979126005883563
+Vegetation,Built Up,Kuwait,0.2312875740072886
+Barren,Built Up,Kuwait,31.45278556676002
+Water,Built Up,Kuwait,0.027850932511207096
+Built Up,Built Up,Oman,49.74081267074234
+Cropland,Built Up,Oman,0.28389747860747244
+Vegetation,Built Up,Oman,3.339041198340531
+Barren,Built Up,Oman,46.57791355396565
+Water,Built Up,Oman,0.05833509834400118

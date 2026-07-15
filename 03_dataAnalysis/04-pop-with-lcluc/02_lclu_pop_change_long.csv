@@ -1,0 +1,26 @@
+class_2000,class_2020,area,pop_count
+Built up,Built_up,54343,36669430
+Cropland,Built_up,15062,4058120
+Vegetation,Built_up,23692,9238436
+Barren,Built_up,38234,31553802
+Water,Built_up,267,93471
+Built up,Cropland,0,0
+Cropland,Cropland,278710,1009784
+Vegetation,Cropland,30914,161875
+Barren,Cropland,66336,122406
+Water,Cropland,376,801
+Built up,Vegetation,0,0
+Cropland,Vegetation,14410,210865
+Vegetation,Vegetation,496752,3359776
+Barren,Vegetation,21994,255808
+Water,Vegetation,666,1422
+Built up,Barren,0,0
+Cropland,Barren,28630,329548
+Vegetation,Barren,15188,585254
+Barren,Barren,5732847,10315962
+Water,Barren,5940,20597
+Built up,Water,0,0
+Cropland,Water,671,4881
+Vegetation,Water,2497,8232
+Barren,Water,14786,25723
+Water,Water,144044,77528

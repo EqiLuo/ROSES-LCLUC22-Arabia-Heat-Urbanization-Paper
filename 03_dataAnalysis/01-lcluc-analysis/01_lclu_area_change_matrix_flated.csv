@@ -1,0 +1,26 @@
+,class_2000,class_2020,area_change
+0,Built Up,Built Up,15274.54
+1,Cropland,Built Up,609.84
+2,Vegetation,Built Up,2749.54
+3,Barren,Built Up,17807.29
+4,Water,Built Up,148.74
+5,Built Up,Cropland,0.0
+6,Cropland,Cropland,14910.61
+7,Vegetation,Cropland,1196.34
+8,Barren,Cropland,8212.73
+9,Water,Cropland,1.4
+10,Built Up,Vegetation,0.0
+11,Cropland,Vegetation,726.9
+12,Vegetation,Vegetation,60982.33
+13,Barren,Vegetation,5017.79
+14,Water,Vegetation,38.22
+15,Built Up,Barren,0.0
+16,Cropland,Barren,8146.25
+17,Vegetation,Barren,4459.39
+18,Barren,Barren,3390419.29
+19,Water,Barren,549.21
+20,Built Up,Water,0.0
+21,Cropland,Water,1.36
+22,Vegetation,Water,32.43
+23,Barren,Water,1262.33
+24,Water,Water,94513.61

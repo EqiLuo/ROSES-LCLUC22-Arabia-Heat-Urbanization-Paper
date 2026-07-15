@@ -1,0 +1,144 @@
+class_2000,class_2020,lclu_change,Country,pop_2000,pop_2020,pop_change,area,pop_den_2000,pop_den_2020,pop_den_change
+Built Up,Built Up,11,United_Arab_Emirates,2101254,4682213,2580959,1856.57,1131.79,2521.97,1390.18
+Cropland,Built Up,21,United_Arab_Emirates,1425,7867,6442,82.18,17.34,95.73,78.39
+Cropland,Cropland,22,United_Arab_Emirates,154,643,489,29.22,5.27,22.01,16.74
+Cropland,Vegetation,23,United_Arab_Emirates,512,1805,1293,53.86,9.51,33.51,24.01
+Cropland,Barren,24,United_Arab_Emirates,1347,8587,7240,246.47,5.47,34.84,29.37
+Cropland,Water,25,United_Arab_Emirates,0,0,0,0.01,0.0,0.0,0.0
+Vegetation,Built Up,31,United_Arab_Emirates,9336,31057,21721,123.91,75.35,250.64,175.3
+Vegetation,Cropland,32,United_Arab_Emirates,67,249,182,6.91,9.7,36.03,26.34
+Vegetation,Vegetation,33,United_Arab_Emirates,1235,4084,2849,142.72,8.65,28.62,19.96
+Vegetation,Barren,34,United_Arab_Emirates,2717,12877,10160,211.45,12.85,60.9,48.05
+Vegetation,Water,35,United_Arab_Emirates,374,999,625,9.3,40.22,107.42,67.2
+Barren,Built Up,41,United_Arab_Emirates,954759,3763030,2808271,2541.11,375.73,1480.86,1105.14
+Barren,Cropland,42,United_Arab_Emirates,158,799,641,69.53,2.27,11.49,9.22
+Barren,Vegetation,43,United_Arab_Emirates,1366,6280,4914,198.28,6.89,31.67,24.78
+Barren,Barren,44,United_Arab_Emirates,162211,655128,492917,85071.66,1.91,7.7,5.79
+Barren,Water,45,United_Arab_Emirates,4658,12852,8194,223.93,20.8,57.39,36.59
+Water,Built Up,51,United_Arab_Emirates,783,15263,14480,52.37,14.95,291.45,276.49
+Water,Cropland,52,United_Arab_Emirates,0,3,3,0.07,0.0,42.86,42.86
+Water,Vegetation,53,United_Arab_Emirates,2,39,37,15.89,0.13,2.45,2.33
+Water,Barren,54,United_Arab_Emirates,442,6106,5664,180.2,2.45,33.88,31.43
+Water,Water,55,United_Arab_Emirates,4950,22362,17412,12187.05,0.41,1.83,1.43
+Built Up,Built Up,11,Qatar,413870,1383637,969767,376.79,1098.41,3672.17,2573.76
+Cropland,Built Up,21,Qatar,112,735,623,6.28,17.83,117.04,99.2
+Cropland,Cropland,22,Qatar,50,134,84,18.53,2.7,7.23,4.53
+Cropland,Vegetation,23,Qatar,13,35,22,2.31,5.63,15.15,9.52
+Cropland,Barren,24,Qatar,49,856,807,5.95,8.24,143.87,135.63
+Cropland,Water,25,Qatar,0,0,0,0.02,0.0,0.0,0.0
+Vegetation,Built Up,31,Qatar,588,3065,2477,9.47,62.09,323.65,261.56
+Vegetation,Cropland,32,Qatar,15,29,14,1.89,7.94,15.34,7.41
+Vegetation,Vegetation,33,Qatar,58,122,64,9.82,5.91,12.42,6.52
+Vegetation,Barren,34,Qatar,170,2119,1949,5.74,29.62,369.16,339.55
+Vegetation,Water,35,Qatar,4,10,6,0.88,4.55,11.36,6.82
+Barren,Built Up,41,Qatar,200108,1192914,992806,906.0,220.87,1316.68,1095.81
+Barren,Cropland,42,Qatar,98,413,315,43.38,2.26,9.52,7.26
+Barren,Vegetation,43,Qatar,138,537,399,28.8,4.79,18.65,13.85
+Barren,Barren,44,Qatar,30543,171403,140860,13531.7,2.26,12.67,10.41
+Barren,Water,45,Qatar,177,746,569,46.98,3.77,15.88,12.11
+Water,Built Up,51,Qatar,57,2568,2511,24.49,2.33,104.86,102.53
+Water,Cropland,52,Qatar,0,0,0,0.01,0.0,0.0,0.0
+Water,Vegetation,53,Qatar,0,1,1,4.81,0.0,0.21,0.21
+Water,Barren,54,Qatar,75,773,698,33.31,2.25,23.21,20.95
+Water,Water,55,Qatar,321,1404,1083,3814.2,0.08,0.37,0.28
+Built Up,Built Up,11,Saudi_Arabia,14289194,21154922,6865728,8635.56,1654.69,2449.75,795.05
+Cropland,Built Up,21,Saudi_Arabia,22317,47442,25125,260.32,85.73,182.24,96.52
+Cropland,Cropland,22,Saudi_Arabia,17319,23301,5982,9626.03,1.8,2.42,0.62
+Cropland,Vegetation,23,Saudi_Arabia,2481,3881,1400,280.94,8.83,13.81,4.98
+Cropland,Barren,24,Saudi_Arabia,16821,38891,22070,7217.02,2.33,5.39,3.06
+Cropland,Water,25,Saudi_Arabia,8,15,7,0.75,10.67,20.0,9.33
+Vegetation,Built Up,31,Saudi_Arabia,143389,218016,74627,890.17,161.08,244.92,83.83
+Vegetation,Cropland,32,Saudi_Arabia,7104,8266,1162,259.84,27.34,31.81,4.47
+Vegetation,Vegetation,33,Saudi_Arabia,82080,117419,35339,13533.41,6.06,8.68,2.61
+Vegetation,Barren,34,Saudi_Arabia,21660,36447,14787,2197.22,9.86,16.59,6.73
+Vegetation,Water,35,Saudi_Arabia,31,47,16,13.66,2.27,3.44,1.17
+Barren,Built Up,41,Saudi_Arabia,4333094,10030993,5697899,10377.54,417.55,966.61,549.06
+Barren,Cropland,42,Saudi_Arabia,13036,16804,3768,6595.39,1.98,2.55,0.57
+Barren,Vegetation,43,Saudi_Arabia,40305,52321,12016,2702.29,14.92,19.36,4.45
+Barren,Barren,44,Saudi_Arabia,2519174,4253752,1734578,2403362.06,1.05,1.77,0.72
+Barren,Water,45,Saudi_Arabia,2252,4450,2198,681.56,3.3,6.53,3.22
+Water,Built Up,51,Saudi_Arabia,1053,8635,7582,25.36,41.52,340.5,298.97
+Water,Cropland,52,Saudi_Arabia,6,6,0,0.83,7.23,7.23,0.0
+Water,Vegetation,53,Saudi_Arabia,12,29,17,12.21,0.98,2.38,1.39
+Water,Barren,54,Saudi_Arabia,532,3088,2556,219.32,2.43,14.08,11.65
+Water,Water,55,Saudi_Arabia,4862,13435,8573,38159.66,0.13,0.35,0.22
+Built Up,Built Up,11,Bahrain,508824,1076981,568157,224.76,2263.85,4791.69,2527.84
+Cropland,Built Up,21,Bahrain,286,941,655,1.86,153.76,505.91,352.15
+Cropland,Cropland,22,Bahrain,5,9,4,0.5,10.0,18.0,8.0
+Cropland,Vegetation,23,Bahrain,2,3,1,0.22,9.09,13.64,4.55
+Cropland,Barren,24,Bahrain,17,47,30,0.37,45.95,127.03,81.08
+Vegetation,Built Up,31,Bahrain,7318,16882,9564,14.96,489.17,1128.48,639.3
+Vegetation,Cropland,32,Bahrain,5,16,11,0.39,12.82,41.03,28.21
+Vegetation,Vegetation,33,Bahrain,123,439,316,4.21,29.22,104.28,75.06
+Vegetation,Barren,34,Bahrain,130,316,186,1.16,112.07,272.41,160.34
+Vegetation,Water,35,Bahrain,3,9,6,0.03,100.0,300.0,200.0
+Barren,Built Up,41,Bahrain,168819,298705,129886,142.79,1182.29,2091.92,909.63
+Barren,Cropland,42,Bahrain,6,11,5,0.74,8.11,14.86,6.76
+Barren,Vegetation,43,Bahrain,43,106,63,1.8,23.89,58.89,35.0
+Barren,Barren,44,Bahrain,21319,46960,25641,466.82,45.67,100.6,54.93
+Barren,Water,45,Bahrain,932,1772,840,4.13,225.67,429.06,203.39
+Water,Built Up,51,Bahrain,1292,23555,22263,39.42,32.78,597.54,564.76
+Water,Vegetation,53,Bahrain,0,4,4,0.06,0.0,66.67,66.67
+Water,Barren,54,Bahrain,412,3642,3230,47.73,8.63,76.3,67.67
+Water,Water,55,Bahrain,1869,7061,5192,1251.48,1.49,5.64,4.15
+Built Up,Built Up,11,Yemen,3749247,6510175,2760928,2275.57,1647.61,2860.9,1213.29
+Cropland,Built Up,21,Yemen,166783,324948,158165,208.54,799.77,1558.2,758.44
+Cropland,Cropland,22,Yemen,341221,622992,281771,5136.3,66.43,121.29,54.86
+Cropland,Vegetation,23,Yemen,55580,106662,51082,376.94,147.45,282.97,135.52
+Cropland,Barren,24,Yemen,33387,74599,41212,645.73,51.7,115.53,63.82
+Cropland,Water,25,Yemen,0,4,4,0.55,0.0,7.27,7.27
+Vegetation,Built Up,31,Yemen,1810831,3210498,1399667,1306.19,1386.35,2457.91,1071.56
+Vegetation,Cropland,32,Yemen,107265,171018,63753,899.47,119.25,190.13,70.88
+Vegetation,Vegetation,33,Yemen,3321818,5607683,2285865,43701.24,76.01,128.32,52.31
+Vegetation,Barren,34,Yemen,260651,438119,177468,1833.02,142.2,239.01,96.82
+Vegetation,Water,35,Yemen,59,114,55,7.41,7.96,15.38,7.42
+Barren,Built Up,41,Yemen,2813335,4784101,1970766,1563.8,1799.04,3059.28,1260.24
+Barren,Cropland,42,Yemen,27406,48485,21079,1279.32,21.42,37.9,16.48
+Barren,Vegetation,43,Yemen,179552,320664,141112,1814.47,98.96,176.73,77.77
+Barren,Barren,44,Yemen,5741766,10015733,4273967,488204.46,11.76,20.52,8.75
+Barren,Water,45,Yemen,1896,3742,1846,105.68,17.94,35.41,17.47
+Water,Built Up,51,Yemen,96,394,298,0.7,137.14,562.86,425.71
+Water,Cropland,52,Yemen,0,0,0,0.5,0.0,0.0,0.0
+Water,Vegetation,53,Yemen,8,17,9,3.93,2.04,4.33,2.29
+Water,Barren,54,Yemen,862,2443,1581,22.36,38.55,109.26,70.71
+Water,Water,55,Yemen,4982,11648,6666,20285.71,0.25,0.57,0.33
+Built Up,Built Up,11,Kuwait,1332411,2917410,1584999,586.49,2271.84,4974.36,2702.52
+Cropland,Built Up,21,Kuwait,1091,2480,1389,18.98,57.48,130.66,73.18
+Cropland,Cropland,22,Kuwait,206,325,119,23.86,8.63,13.62,4.99
+Cropland,Vegetation,23,Kuwait,35,73,38,2.04,17.16,35.78,18.63
+Cropland,Barren,24,Kuwait,146,398,252,7.58,19.26,52.51,33.25
+Cropland,Water,25,Kuwait,1,1,0,0.03,33.33,33.33,0.0
+Vegetation,Built Up,31,Kuwait,4490,9863,5373,15.16,296.17,650.59,354.42
+Vegetation,Cropland,32,Kuwait,29,50,21,1.94,14.95,25.77,10.82
+Vegetation,Vegetation,33,Kuwait,159,288,129,4.25,37.41,67.76,30.35
+Vegetation,Barren,34,Kuwait,457,979,522,7.28,62.77,134.48,71.7
+Vegetation,Water,35,Kuwait,12,28,16,0.05,240.0,560.0,320.0
+Barren,Built Up,41,Kuwait,529958,1260632,730674,738.95,717.18,1705.98,988.8
+Barren,Cropland,42,Kuwait,656,1071,415,51.67,12.7,20.73,8.03
+Barren,Vegetation,43,Kuwait,642,1281,639,34.38,18.67,37.26,18.59
+Barren,Barren,44,Kuwait,63150,159057,95907,21661.8,2.92,7.34,4.43
+Barren,Water,45,Kuwait,412,1784,1372,81.22,5.07,21.97,16.89
+Water,Built Up,51,Kuwait,101,748,647,2.83,35.69,264.31,228.62
+Water,Vegetation,53,Kuwait,1,3,2,0.12,8.33,25.0,16.67
+Water,Barren,54,Kuwait,20,134,114,21.23,0.94,6.31,5.37
+Water,Water,55,Kuwait,1029,4125,3096,2823.13,0.36,1.46,1.1
+Built Up,Built Up,11,Oman,1142719,1974076,831357,1319.59,865.97,1495.98,630.01
+Cropland,Built Up,21,Oman,2692,7437,4745,31.68,84.97,234.75,149.78
+Cropland,Cropland,22,Oman,1623,3081,1458,76.38,21.25,40.34,19.09
+Cropland,Vegetation,23,Oman,247,515,268,10.61,23.28,48.54,25.26
+Cropland,Barren,24,Oman,452,1243,791,23.17,19.51,53.65,34.14
+Vegetation,Built Up,31,Oman,61269,117077,55808,389.8,157.18,300.35,143.17
+Vegetation,Cropland,32,Oman,861,1559,698,26.28,32.76,59.32,26.56
+Vegetation,Vegetation,33,Oman,20184,29408,9224,3591.85,5.62,8.19,2.57
+Vegetation,Barren,34,Oman,15456,36516,21060,203.72,75.87,179.25,103.38
+Vegetation,Water,35,Oman,4,10,6,1.1,3.64,9.09,5.45
+Barren,Built Up,41,Oman,720134,1498627,778493,1537.47,468.39,974.74,506.35
+Barren,Cropland,42,Oman,1010,2051,1041,172.85,5.84,11.87,6.02
+Barren,Vegetation,43,Oman,3373,6048,2675,239.06,14.11,25.3,11.19
+Barren,Barren,44,Oman,391674,907337,515663,378264.26,1.04,2.4,1.36
+Barren,Water,45,Oman,552,1111,559,119.06,4.64,9.33,4.7
+Water,Built Up,51,Oman,124,1099,975,3.59,34.54,306.13,271.59
+Water,Cropland,52,Oman,0,0,0,0.0,,,
+Water,Vegetation,53,Oman,0,1,1,1.19,0.0,0.84,0.84
+Water,Barren,54,Oman,160,523,363,25.1,6.37,20.84,14.46
+Water,Water,55,Oman,2482,5005,2523,15996.96,0.16,0.31,0.16

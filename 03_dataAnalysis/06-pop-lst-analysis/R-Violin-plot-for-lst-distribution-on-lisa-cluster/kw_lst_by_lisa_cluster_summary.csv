@@ -1,0 +1,9 @@
+region,n_total,kw_chi2,kw_df,kw_p,epsilon_sq,effsize_magnitude
+Arabian Peninsula,48322891,3895.14,3,<0.001,0.049,small
+BAH,238070,6153.11,3,<0.001,0.077,moderate
+KWT,1275794,37903.45,3,<0.001,0.474,large
+OMN,5147782,7539.96,3,<0.001,0.094,moderate
+QTR,1099410,34531.72,3,<0.001,0.432,large
+SAU,30871285,3673.29,3,<0.001,0.046,small
+UAE,4844862,22009.5,3,<0.001,0.275,large
+YEM,4845688,884.53,3,<0.001,0.011,small

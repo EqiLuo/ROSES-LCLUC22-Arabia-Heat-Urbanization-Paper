@@ -1,0 +1,22 @@
+class_2000,class_2020,pop_change_Bahrain,pop_change_Kuwait,pop_change_Oman,pop_change_Qatar,pop_change_Saudi_Arabia,pop_change_United_Arab_Emirates,pop_change_Yemen
+Barren,Barren,25641,95907,515663,140861,1734577,492916,4273966
+Barren,Built Up,129886,730674,778494,992805,5697900,2808271,1970765
+Barren,Cropland,5,415,1041,314,3768,640,21080
+Barren,Vegetation,62,639,2675,399,12016,4913,141112
+Barren,Water,840,1372,560,570,2198,8194,1845
+Built Up,Built Up,568157,1584999,831357,969766,6865729,2580958,2760928
+Cropland,Barren,31,252,792,807,22070,7241,41212
+Cropland,Built Up,654,1389,4745,622,25125,6443,158165
+Cropland,Cropland,4,119,1459,84,5983,489,281771
+Cropland,Vegetation,1,38,268,22,1400,1293,51082
+Cropland,Water,0,1,0,1,8,0,4
+Vegetation,Barren,186,522,21059,1949,14787,10160,177468
+Vegetation,Built Up,9564,5373,55808,2477,74627,21721,1399667
+Vegetation,Cropland,11,21,698,14,1163,182,63753
+Vegetation,Vegetation,316,129,9224,64,35339,2849,2285865
+Vegetation,Water,5,17,6,6,16,625,55
+Water,Barren,3231,113,363,697,2556,5664,1581
+Water,Built Up,22263,648,975,2510,7582,14480,299
+Water,Cropland,0,0,0,0,-1,3,0
+Water,Vegetation,3,2,1,1,17,37,10
+Water,Water,5192,3096,2522,1082,8574,17412,6667

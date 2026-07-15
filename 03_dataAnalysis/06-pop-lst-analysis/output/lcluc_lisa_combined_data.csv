@@ -1,0 +1,78 @@
+cluster_id,cluster_name,lcluc_id,lcluc_name,count,percentage
+1.0,High ΔPop - High ΔLST,54,Water to Barren,4987,1.1145254830094646
+1.0,High ΔPop - High ΔLST,51,Water to Built-up,16215,3.6238280944452512
+1.0,High ΔPop - High ΔLST,44,Barren Unchanged,102569,22.922752008581867
+1.0,High ΔPop - High ΔLST,11,Built-up Unchanged,161827,36.16609491457242
+1.0,High ΔPop - High ΔLST,55,Water Unchanged,1230,0.27488797756198946
+1.0,High ΔPop - High ΔLST,41,Barren to Built-up,130479,29.160250751472216
+1.0,High ΔPop - High ΔLST,34,Vegetation to Barren,8590,1.9197461197215362
+1.0,High ΔPop - High ΔLST,31,Vegetation to Built-up,9227,2.0621068040361603
+1.0,High ΔPop - High ΔLST,35,Vegetation to Water,59,0.013185683476550714
+1.0,High ΔPop - High ΔLST,22,Cropland Unchanged,142,0.03173503480796951
+1.0,High ΔPop - High ΔLST,32,Vegetation to Cropland,25,0.005587154015487591
+1.0,High ΔPop - High ΔLST,33,Vegetation Unchanged,847,0.18929277804471958
+1.0,High ΔPop - High ΔLST,43,Barren to Vegetation,646,0.14437205976019934
+1.0,High ΔPop - High ΔLST,53,Water to Vegetation,34,0.007598529461063123
+1.0,High ΔPop - High ΔLST,42,Barren to Cropland,8,0.001787889284956029
+1.0,High ΔPop - High ΔLST,21,Cropland to Built-up,4480,1.0012179995753763
+1.0,High ΔPop - High ΔLST,24,Cropland to Barren,4958,1.108044384351499
+1.0,High ΔPop - High ΔLST,45,Barren to Water,729,0.16292141109161815
+1.0,High ΔPop - High ΔLST,23,Cropland to Vegetation,401,0.08961795040842095
+1.0,High ΔPop - High ΔLST,52,Water to Cropland,2,0.00044697232123900725
+2.0,Low ΔPop - High ΔLST,55,Water Unchanged,6458,0.32699131533750286
+2.0,Low ΔPop - High ΔLST,51,Water to Built-up,14571,0.73778111734016
+2.0,Low ΔPop - High ΔLST,11,Built-up Unchanged,228586,11.574115331021744
+2.0,Low ΔPop - High ΔLST,44,Barren Unchanged,1129190,57.174871998444544
+2.0,Low ΔPop - High ΔLST,41,Barren to Built-up,118719,6.011161654622638
+2.0,Low ΔPop - High ΔLST,54,Water to Barren,18075,0.9152009948475324
+2.0,Low ΔPop - High ΔLST,45,Barren to Water,695,0.035190301046696265
+2.0,Low ΔPop - High ΔLST,31,Vegetation to Built-up,44480,2.252179266988561
+2.0,Low ΔPop - High ΔLST,34,Vegetation to Barren,119858,6.068833241517871
+2.0,Low ΔPop - High ΔLST,33,Vegetation Unchanged,28092,1.4223970316601315
+2.0,Low ΔPop - High ΔLST,53,Water to Vegetation,212,0.010734307657409507
+2.0,Low ΔPop - High ΔLST,35,Vegetation to Water,44,0.002227875174179332
+2.0,Low ΔPop - High ΔLST,43,Barren to Vegetation,11640,0.589374250623805
+2.0,Low ΔPop - High ΔLST,21,Cropland to Built-up,49224,2.4923847175864418
+2.0,Low ΔPop - High ΔLST,24,Cropland to Barren,164996,8.35432936906575
+2.0,Low ΔPop - High ΔLST,32,Vegetation to Cropland,885,0.0448106711170161
+2.0,Low ΔPop - High ΔLST,42,Barren to Cropland,1070,0.05417787355390648
+2.0,Low ΔPop - High ΔLST,22,Cropland Unchanged,8408,0.42572669237499594
+2.0,Low ΔPop - High ΔLST,23,Cropland to Vegetation,29716,1.5046258789980231
+2.0,Low ΔPop - High ΔLST,52,Water to Cropland,57,0.0028861110210959525
+3.0,Low ΔPop - Low ΔLST,44,Barren Unchanged,575067,52.78551110156493
+3.0,Low ΔPop - Low ΔLST,34,Vegetation to Barren,1122,0.10298859690428394
+3.0,Low ΔPop - Low ΔLST,11,Built-up Unchanged,100535,9.228127085358455
+3.0,Low ΔPop - Low ΔLST,41,Barren to Built-up,320470,29.416003253044455
+3.0,Low ΔPop - Low ΔLST,43,Barren to Vegetation,34162,3.1357365841748197
+3.0,Low ΔPop - Low ΔLST,31,Vegetation to Built-up,14068,1.2913044396162803
+3.0,Low ΔPop - Low ΔLST,33,Vegetation Unchanged,8495,0.7797576922476757
+3.0,Low ΔPop - Low ΔLST,55,Water Unchanged,2245,0.20606898400188722
+3.0,Low ΔPop - Low ΔLST,45,Barren to Water,8612,0.7904971448660367
+3.0,Low ΔPop - Low ΔLST,21,Cropland to Built-up,3439,0.31566647482516264
+3.0,Low ΔPop - Low ΔLST,42,Barren to Cropland,13006,1.193823254311156
+3.0,Low ΔPop - Low ΔLST,32,Vegetation to Cropland,2034,0.18670125321150938
+3.0,Low ΔPop - Low ΔLST,54,Water to Barren,113,0.010372291845083854
+3.0,Low ΔPop - Low ΔLST,22,Cropland Unchanged,3619,0.33218870962264135
+3.0,Low ΔPop - Low ΔLST,51,Water to Built-up,69,0.006333523339033504
+3.0,Low ΔPop - Low ΔLST,35,Vegetation to Water,120,0.011014823198319139
+3.0,Low ΔPop - Low ΔLST,53,Water to Vegetation,12,0.001101482319831914
+3.0,Low ΔPop - Low ΔLST,23,Cropland to Vegetation,1976,0.1813774219989885
+3.0,Low ΔPop - Low ΔLST,24,Cropland to Barren,277,0.02542588354945334
+4.0,High ΔPop - Low ΔLST,44,Barren Unchanged,119806,8.964736975218756
+4.0,High ΔPop - Low ΔLST,41,Barren to Built-up,869664,65.07444549368684
+4.0,High ΔPop - Low ΔLST,31,Vegetation to Built-up,3760,0.2813499409614087
+4.0,High ΔPop - Low ΔLST,11,Built-up Unchanged,335647,25.115495647306897
+4.0,High ΔPop - Low ΔLST,55,Water Unchanged,603,0.045120748510566334
+4.0,High ΔPop - Low ΔLST,34,Vegetation to Barren,232,0.017359889974214577
+4.0,High ΔPop - Low ΔLST,45,Barren to Water,2829,0.21168589972867688
+4.0,High ΔPop - Low ΔLST,54,Water to Barren,14,0.0010475795674095003
+4.0,High ΔPop - Low ΔLST,43,Barren to Vegetation,2124,0.15893278579841277
+4.0,High ΔPop - Low ΔLST,33,Vegetation Unchanged,388,0.029032919439634725
+4.0,High ΔPop - Low ΔLST,51,Water to Built-up,167,0.012496127696956183
+4.0,High ΔPop - Low ΔLST,21,Cropland to Built-up,527,0.03943388800177191
+4.0,High ΔPop - Low ΔLST,42,Barren to Cropland,363,0.02716224164068919
+4.0,High ΔPop - Low ΔLST,32,Vegetation to Cropland,35,0.002618948918523751
+4.0,High ΔPop - Low ΔLST,24,Cropland to Barren,4,0.0002993084478312858
+4.0,High ΔPop - Low ΔLST,22,Cropland Unchanged,24,0.0017958506869877149
+4.0,High ΔPop - Low ΔLST,35,Vegetation to Water,148,0.011074412569757575
+4.0,High ΔPop - Low ΔLST,23,Cropland to Vegetation,79,0.005911341844667894

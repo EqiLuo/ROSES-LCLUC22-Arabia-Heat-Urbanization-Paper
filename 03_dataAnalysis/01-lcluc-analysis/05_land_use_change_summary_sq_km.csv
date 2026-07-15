@@ -1,0 +1,201 @@
+class_2000,class_2020,area_change,Country
+Built Up,Built Up,224.76,BAH
+Cropland,Built Up,1.86,BAH
+Vegetation,Built Up,14.96,BAH
+Barren,Built Up,142.79,BAH
+Water,Built Up,39.42,BAH
+Built Up,Cropland,0.0,BAH
+Cropland,Cropland,0.5,BAH
+Vegetation,Cropland,0.39,BAH
+Barren,Cropland,0.74,BAH
+Water,Cropland,0.0,BAH
+Built Up,Vegetation,0.0,BAH
+Cropland,Vegetation,0.22,BAH
+Vegetation,Vegetation,4.21,BAH
+Barren,Vegetation,1.8,BAH
+Water,Vegetation,0.06,BAH
+Built Up,Barren,0.0,BAH
+Cropland,Barren,0.37,BAH
+Vegetation,Barren,1.16,BAH
+Barren,Barren,466.82,BAH
+Water,Barren,47.73,BAH
+Built Up,Water,0.0,BAH
+Cropland,Water,0.0,BAH
+Vegetation,Water,0.03,BAH
+Barren,Water,4.13,BAH
+Water,Water,19.42,BAH
+Built Up,Built Up,586.49,KWT
+Cropland,Built Up,18.98,KWT
+Vegetation,Built Up,15.16,KWT
+Barren,Built Up,738.95,KWT
+Water,Built Up,2.83,KWT
+Built Up,Cropland,0.0,KWT
+Cropland,Cropland,23.86,KWT
+Vegetation,Cropland,1.94,KWT
+Barren,Cropland,51.67,KWT
+Water,Cropland,0.0,KWT
+Built Up,Vegetation,0.0,KWT
+Cropland,Vegetation,2.04,KWT
+Vegetation,Vegetation,4.25,KWT
+Barren,Vegetation,34.38,KWT
+Water,Vegetation,0.12,KWT
+Built Up,Barren,0.0,KWT
+Cropland,Barren,7.58,KWT
+Vegetation,Barren,7.28,KWT
+Barren,Barren,21661.8,KWT
+Water,Barren,21.23,KWT
+Built Up,Water,0.0,KWT
+Cropland,Water,0.03,KWT
+Vegetation,Water,0.05,KWT
+Barren,Water,81.22,KWT
+Water,Water,120.8,KWT
+Built Up,Built Up,1319.59,OMN
+Cropland,Built Up,31.68,OMN
+Vegetation,Built Up,389.8,OMN
+Barren,Built Up,1537.47,OMN
+Water,Built Up,3.59,OMN
+Built Up,Cropland,0.0,OMN
+Cropland,Cropland,76.38,OMN
+Vegetation,Cropland,26.28,OMN
+Barren,Cropland,172.85,OMN
+Water,Cropland,0.0,OMN
+Built Up,Vegetation,0.0,OMN
+Cropland,Vegetation,10.61,OMN
+Vegetation,Vegetation,3591.85,OMN
+Barren,Vegetation,239.06,OMN
+Water,Vegetation,1.19,OMN
+Built Up,Barren,0.0,OMN
+Cropland,Barren,23.17,OMN
+Vegetation,Barren,203.72,OMN
+Barren,Barren,378264.26,OMN
+Water,Barren,25.1,OMN
+Built Up,Water,0.0,OMN
+Cropland,Water,0.0,OMN
+Vegetation,Water,1.1,OMN
+Barren,Water,119.06,OMN
+Water,Water,171.36,OMN
+Built Up,Built Up,376.79,QTR
+Cropland,Built Up,6.28,QTR
+Vegetation,Built Up,9.47,QTR
+Barren,Built Up,906.0,QTR
+Water,Built Up,24.49,QTR
+Built Up,Cropland,0.0,QTR
+Cropland,Cropland,18.53,QTR
+Vegetation,Cropland,1.89,QTR
+Barren,Cropland,43.38,QTR
+Water,Cropland,0.01,QTR
+Built Up,Vegetation,0.0,QTR
+Cropland,Vegetation,2.31,QTR
+Vegetation,Vegetation,9.82,QTR
+Barren,Vegetation,28.8,QTR
+Water,Vegetation,4.81,QTR
+Built Up,Barren,0.0,QTR
+Cropland,Barren,5.95,QTR
+Vegetation,Barren,5.74,QTR
+Barren,Barren,13531.7,QTR
+Water,Barren,33.31,QTR
+Built Up,Water,0.0,QTR
+Cropland,Water,0.02,QTR
+Vegetation,Water,0.88,QTR
+Barren,Water,46.98,QTR
+Water,Water,63.38,QTR
+Built Up,Built Up,1856.57,UAE
+Cropland,Built Up,82.18,UAE
+Vegetation,Built Up,123.91,UAE
+Barren,Built Up,2541.11,UAE
+Water,Built Up,52.37,UAE
+Built Up,Cropland,0.0,UAE
+Cropland,Cropland,29.22,UAE
+Vegetation,Cropland,6.91,UAE
+Barren,Cropland,69.53,UAE
+Water,Cropland,0.07,UAE
+Built Up,Vegetation,0.0,UAE
+Cropland,Vegetation,53.86,UAE
+Vegetation,Vegetation,142.72,UAE
+Barren,Vegetation,198.28,UAE
+Water,Vegetation,15.89,UAE
+Built Up,Barren,0.0,UAE
+Cropland,Barren,246.47,UAE
+Vegetation,Barren,211.45,UAE
+Barren,Barren,85071.66,UAE
+Water,Barren,180.2,UAE
+Built Up,Water,0.0,UAE
+Cropland,Water,0.01,UAE
+Vegetation,Water,9.3,UAE
+Barren,Water,223.93,UAE
+Water,Water,269.49,UAE
+Built Up,Built Up,15274.54,AP
+Cropland,Built Up,609.84,AP
+Vegetation,Built Up,2749.54,AP
+Barren,Built Up,17807.29,AP
+Water,Built Up,148.74,AP
+Built Up,Cropland,0.0,AP
+Cropland,Cropland,14910.61,AP
+Vegetation,Cropland,1196.34,AP
+Barren,Cropland,8212.73,AP
+Water,Cropland,1.4,AP
+Built Up,Vegetation,0.0,AP
+Cropland,Vegetation,726.9,AP
+Vegetation,Vegetation,60982.33,AP
+Barren,Vegetation,5017.79,AP
+Water,Vegetation,38.22,AP
+Built Up,Barren,0.0,AP
+Cropland,Barren,8146.25,AP
+Vegetation,Barren,4459.39,AP
+Barren,Barren,3390419.29,AP
+Water,Barren,549.21,AP
+Built Up,Water,0.0,AP
+Cropland,Water,1.36,AP
+Vegetation,Water,32.43,AP
+Barren,Water,1262.33,AP
+Water,Water,1401.05,AP
+Built Up,Built Up,2275.57,YEM
+Cropland,Built Up,208.54,YEM
+Vegetation,Built Up,1306.19,YEM
+Barren,Built Up,1563.8,YEM
+Water,Built Up,0.7,YEM
+Built Up,Cropland,0.0,YEM
+Cropland,Cropland,5136.3,YEM
+Vegetation,Cropland,899.47,YEM
+Barren,Cropland,1279.32,YEM
+Water,Cropland,0.5,YEM
+Built Up,Vegetation,0.0,YEM
+Cropland,Vegetation,376.94,YEM
+Vegetation,Vegetation,43701.24,YEM
+Barren,Vegetation,1814.47,YEM
+Water,Vegetation,3.93,YEM
+Built Up,Barren,0.0,YEM
+Cropland,Barren,645.73,YEM
+Vegetation,Barren,1833.02,YEM
+Barren,Barren,488204.46,YEM
+Water,Barren,22.36,YEM
+Built Up,Water,0.0,YEM
+Cropland,Water,0.55,YEM
+Vegetation,Water,7.41,YEM
+Barren,Water,105.68,YEM
+Water,Water,237.86,YEM
+Built Up,Built Up,8635.56,SAU
+Cropland,Built Up,260.32,SAU
+Vegetation,Built Up,890.17,SAU
+Barren,Built Up,10377.54,SAU
+Water,Built Up,25.36,SAU
+Built Up,Cropland,0.0,SAU
+Cropland,Cropland,9626.03,SAU
+Vegetation,Cropland,259.84,SAU
+Barren,Cropland,6595.39,SAU
+Water,Cropland,0.83,SAU
+Built Up,Vegetation,0.0,SAU
+Cropland,Vegetation,280.94,SAU
+Vegetation,Vegetation,13533.41,SAU
+Barren,Vegetation,2702.29,SAU
+Water,Vegetation,12.21,SAU
+Built Up,Barren,0.0,SAU
+Cropland,Barren,7217.02,SAU
+Vegetation,Barren,2197.22,SAU
+Barren,Barren,2403362.06,SAU
+Water,Barren,219.32,SAU
+Built Up,Water,0.0,SAU
+Cropland,Water,0.75,SAU
+Vegetation,Water,13.66,SAU
+Barren,Water,681.56,SAU
+Water,Water,518.87,SAU
